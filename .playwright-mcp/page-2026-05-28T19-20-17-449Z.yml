@@ -1,0 +1,332 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - main [ref=e3]:
+    - region "Greenwich Golf Club" [ref=e4]:
+      - img "Aerial view of Greenwich Golf Club at golden hour, fairway with lake beside the 9th hole" [ref=e5]
+      - generic [ref=e7]:
+        - generic [ref=e8]: Greenwich
+        - navigation "Primary navigation" [ref=e9]:
+          - generic [ref=e10]:
+            - link "Membership" [ref=e11] [cursor=pointer]:
+              - /url: "#membership"
+            - link "Events" [ref=e12] [cursor=pointer]:
+              - /url: "#events"
+            - link "Contact" [ref=e13] [cursor=pointer]:
+              - /url: "#contacts"
+      - generic [ref=e14]:
+        - heading "The art of winning without the fuss" [level=1] [ref=e15]:
+          - text: The art of winning
+          - text: without the fuss
+        - paragraph [ref=e16]: 18 championship holes, a private community, a cigar lounge 30 minutes from the city.
+        - generic [ref=e17]:
+          - button "Book a guest visit" [ref=e18] [cursor=pointer]
+          - link "Explore membership →" [ref=e19] [cursor=pointer]:
+            - /url: "#membership"
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - generic [ref=e23]:
+              - generic [ref=e24]: Name
+              - textbox "Name" [ref=e25]
+            - generic [ref=e26]:
+              - generic [ref=e27]: Phone
+              - textbox "Phone" [ref=e28]:
+                - /placeholder: +7 (___) ___-__-__
+            - generic [ref=e29]:
+              - generic [ref=e30]: Preferred date
+              - textbox "Preferred date" [ref=e31]
+          - button "Request a visit" [ref=e33] [cursor=pointer]
+    - region "Gallery" [ref=e34]:
+      - heading "Some things cannot be printed on a business card" [level=2] [ref=e36]
+      - generic [ref=e38]:
+        - img "Aerial view of the 9th fairway curving around the lake at golden hour" [ref=e40]
+        - img "Golf ball at the edge of the cup, backlit by late afternoon sun" [ref=e42]
+        - img "Championship green at dawn, flag casting a long shadow across the dew-covered surface" [ref=e44]
+        - img "Clubhouse ballroom set for a private gala, terrace doors open to the fairway" [ref=e46]
+        - img "Morning light breaking through the treeline onto the 7th fairway" [ref=e48]
+        - img "Golf course aerial view at sunset, perfectly manicured fairways" [ref=e50]
+        - img "Golfer in mid-swing on the championship course" [ref=e52]
+    - generic [ref=e54]:
+      - generic [ref=e55]:
+        - generic [ref=e56]:
+          - heading "Not a lawn with flags" [level=2] [ref=e57]:
+            - text: Not a lawn
+            - text: with flags
+          - paragraph [ref=e58]: Greenwich is a private ecosystem for people who stopped separating work from life because they never needed to. The course is where the real conversations happen, after the formalities end.
+          - paragraph [ref=e59]: Membership is selective. We limit numbers deliberately. If you are reading this, you are already the right kind of curious.
+        - img "A Titleist golf ball resting at the edge of the cup, backlit by late afternoon sun" [ref=e62]
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - paragraph [ref=e65]:
+            - text: "0"
+            - generic [ref=e66]: yds
+          - paragraph [ref=e67]: Championship length
+        - generic [ref=e68]:
+          - paragraph [ref=e69]:
+            - generic [ref=e70]: "5"
+            - generic "0 stars" [ref=e71]:
+              - generic [ref=e72]: ★
+              - generic [ref=e73]: ★
+              - generic [ref=e74]: ★
+              - generic [ref=e75]: ★
+              - generic [ref=e76]: ★
+          - paragraph [ref=e77]: Service standard
+        - generic [ref=e78]:
+          - paragraph [ref=e79]:
+            - text: "0"
+            - generic [ref=e80]: +
+          - paragraph [ref=e81]: Exclusive members
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - blockquote [ref=e84]: “The club is not about golf. It is about who you meet here on a Tuesday morning.”
+          - generic [ref=e85]:
+            - paragraph [ref=e86]: Artem K.
+            - paragraph [ref=e87]: CEO, IT Holding
+        - generic [ref=e88]:
+          - blockquote [ref=e89]: “Three deals in six months. The 19th hole is the most productive meeting room I have ever used.”
+          - generic [ref=e90]:
+            - paragraph [ref=e91]: Mikhail V.
+            - paragraph [ref=e92]: Founder, Private Equity
+        - generic [ref=e93]:
+          - blockquote [ref=e94]: “I joined for the game. Two years in, it is the best professional investment I have made.”
+          - generic [ref=e95]:
+            - paragraph [ref=e96]: Elena S.
+            - paragraph [ref=e97]: Managing Director, FMCG
+    - region "Interactive course map" [ref=e98]:
+      - generic [ref=e99]:
+        - paragraph [ref=e100]: 18 holes · 7,200 yards · par 72
+        - heading "The course" [level=2] [ref=e101]
+      - img "Golf course schematic with 18 holes and key locations. Use interactive markers to explore." [ref=e103]:
+        - generic "Hole 1" [ref=e117]:
+          - generic [ref=e119]: "1"
+        - generic "Hole 2" [ref=e120]:
+          - generic [ref=e122]: "2"
+        - generic "Hole 3" [ref=e123]:
+          - generic [ref=e125]: "3"
+        - generic "Hole 4" [ref=e126]:
+          - generic [ref=e128]: "4"
+        - generic "Hole 5" [ref=e129]:
+          - generic [ref=e131]: "5"
+        - generic "Hole 6" [ref=e132]:
+          - generic [ref=e134]: "6"
+        - generic "Hole 7" [ref=e135]:
+          - generic [ref=e137]: "7"
+        - generic "Hole 8" [ref=e138]:
+          - generic [ref=e140]: "8"
+        - generic "Hole 9" [ref=e141]:
+          - generic [ref=e143]: "9"
+        - generic "Hole 10" [ref=e144]:
+          - generic [ref=e146]: "10"
+        - generic "Hole 11" [ref=e147]:
+          - generic [ref=e149]: "11"
+        - generic "Hole 12" [ref=e150]:
+          - generic [ref=e152]: "12"
+        - generic "Hole 13" [ref=e153]:
+          - generic [ref=e155]: "13"
+        - generic "Hole 14" [ref=e156]:
+          - generic [ref=e158]: "14"
+        - generic "Hole 15" [ref=e159]:
+          - generic [ref=e161]: "15"
+        - generic "Hole 16" [ref=e162]:
+          - generic [ref=e164]: "16"
+        - generic "Hole 17" [ref=e165]:
+          - generic [ref=e167]: "17"
+        - generic "Hole 18" [ref=e168]:
+          - generic [ref=e170]: "18"
+        - button "Clubhouse" [ref=e171] [cursor=pointer]
+        - button "Golf Academy" [ref=e174] [cursor=pointer]
+        - button "Restaurant & Bar" [ref=e177] [cursor=pointer]
+        - button "Lake — 9th hole" [ref=e180] [cursor=pointer]
+      - generic [ref=e183]:
+        - generic [ref=e186]: Key location — tap to explore
+        - generic [ref=e189]: Hole
+    - generic [ref=e191]:
+      - heading "Choose your access" [level=2] [ref=e193]
+      - generic [ref=e194]:
+        - generic [ref=e195]:
+          - article [ref=e196]:
+            - generic [ref=e197]:
+              - generic [ref=e198]:
+                - paragraph [ref=e199]: Individual
+                - heading "Silver" [level=3] [ref=e200]
+              - paragraph [ref=e201]: Full course access for one member with all club facilities and personal coaching.
+            - generic [ref=e202]:
+              - list [ref=e203]:
+                - listitem [ref=e204]:
+                  - generic [ref=e205]: ·
+                  - text: 18-hole championship course
+                - listitem [ref=e206]:
+                  - generic [ref=e207]: ·
+                  - text: Private locker room
+                - listitem [ref=e208]:
+                  - generic [ref=e209]: ·
+                  - text: Personal coaching sessions
+                - listitem [ref=e210]:
+                  - generic [ref=e211]: ·
+                  - text: Pro shop access
+              - paragraph [ref=e212]: Price on request
+              - button "Get a Quote" [ref=e213] [cursor=pointer]
+              - generic [ref=e215]:
+                - generic [ref=e216]:
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: Name
+                    - textbox "Name" [ref=e219]
+                  - generic [ref=e220]:
+                    - generic [ref=e221]: Phone
+                    - textbox "Phone" [ref=e222]
+                - button "Send request" [ref=e224] [cursor=pointer]
+          - article [ref=e225]:
+            - generic [ref=e226]:
+              - generic [ref=e227]:
+                - paragraph [ref=e228]: Family
+                - heading "Gold" [level=3] [ref=e229]
+              - paragraph [ref=e230]: All Silver benefits extended to your spouse and children, with dining and hotel privileges.
+            - generic [ref=e231]:
+              - list [ref=e232]:
+                - listitem [ref=e233]:
+                  - generic [ref=e234]: ·
+                  - text: All Silver benefits
+                - listitem [ref=e235]:
+                  - generic [ref=e236]: ·
+                  - text: Spouse and children included
+                - listitem [ref=e237]:
+                  - generic [ref=e238]: ·
+                  - text: Restaurant and hotel discounts
+                - listitem [ref=e239]:
+                  - generic [ref=e240]: ·
+                  - text: Youth golf programs
+              - paragraph [ref=e241]: Price on request
+              - button "Get a Quote" [ref=e242] [cursor=pointer]
+              - generic [ref=e244]:
+                - generic [ref=e245]:
+                  - generic [ref=e246]:
+                    - generic [ref=e247]: Name
+                    - textbox "Name" [ref=e248]
+                  - generic [ref=e249]:
+                    - generic [ref=e250]: Phone
+                    - textbox "Phone" [ref=e251]
+                - button "Send request" [ref=e253] [cursor=pointer]
+        - article [ref=e254]:
+          - generic [ref=e255]:
+            - generic [ref=e256]:
+              - paragraph [ref=e257]: Corporate
+              - heading "Platinum" [level=3] [ref=e258]
+            - paragraph [ref=e259]: Unlimited access, cigar lounge reservations, guest privileges, and private tournament priority.
+          - generic [ref=e260]:
+            - list [ref=e261]:
+              - listitem [ref=e262]:
+                - generic [ref=e263]: ·
+                - text: Unlimited course access
+              - listitem [ref=e264]:
+                - generic [ref=e265]: ·
+                - text: Cigar room reservations
+              - listitem [ref=e266]:
+                - generic [ref=e267]: ·
+                - text: Guest privileges
+              - listitem [ref=e268]:
+                - generic [ref=e269]: ·
+                - text: Private tournament priority
+            - paragraph [ref=e270]: Price on request
+            - button "Get a Quote" [ref=e271] [cursor=pointer]
+            - generic [ref=e273]:
+              - generic [ref=e274]:
+                - generic [ref=e275]:
+                  - generic [ref=e276]: Name
+                  - textbox "Name" [ref=e277]
+                - generic [ref=e278]:
+                  - generic [ref=e279]: Phone
+                  - textbox "Phone" [ref=e280]
+              - button "Send request" [ref=e282] [cursor=pointer]
+    - region "Events and venue rental" [ref=e283]:
+      - generic [ref=e284]:
+        - img "Clubhouse ballroom set for a private gala, terrace doors open to the fairway" [ref=e286]
+        - generic [ref=e287]:
+          - generic [ref=e288]:
+            - paragraph [ref=e289]: Private events
+            - heading "Beyond the fairway" [level=2] [ref=e290]
+            - paragraph [ref=e291]: The clubhouse hosts board dinners, gala evenings, and corporate retreats with the same standard of service you will find on the course.
+          - list [ref=e292]:
+            - listitem [ref=e293]:
+              - generic [ref=e294]: ·
+              - text: Up to 280 guests
+            - listitem [ref=e295]:
+              - generic [ref=e296]: ·
+              - text: In-house catering team
+            - listitem [ref=e297]:
+              - generic [ref=e298]: ·
+              - text: AV, lighting and sound control
+            - listitem [ref=e299]:
+              - generic [ref=e300]: ·
+              - text: Valet parking and private security
+            - listitem [ref=e301]:
+              - generic [ref=e302]: ·
+              - text: Exclusive terrace overlooking the course
+          - generic [ref=e303]:
+            - button "Request the venue guide" [ref=e304] [cursor=pointer]
+            - generic [ref=e305]:
+              - generic [ref=e306]:
+                - generic [ref=e307]: Name
+                - textbox "Name" [ref=e308]:
+                  - /placeholder: Your name
+              - generic [ref=e309]:
+                - generic [ref=e310]: Phone
+                - textbox "Phone" [ref=e311]:
+                  - /placeholder: +7 (___) ___-__-__
+              - generic [ref=e312]:
+                - generic [ref=e313]: Email (optional)
+                - textbox "Email (optional)" [ref=e314]:
+                  - /placeholder: you@example.com
+              - button "Send request" [ref=e315] [cursor=pointer]
+  - contentinfo "Footer with contact information and callback form" [ref=e316]:
+    - generic [ref=e317]:
+      - generic [ref=e318]:
+        - generic [ref=e319]:
+          - paragraph [ref=e320]: Greenwich
+          - paragraph [ref=e321]: Private Golf Club
+        - generic [ref=e322]:
+          - paragraph [ref=e323]:
+            - text: Moscow Region
+            - text: Rublevskoe Highway, 85
+          - link "+7 (499) 123-45-67" [ref=e324] [cursor=pointer]:
+            - /url: tel:+74991234567
+          - link "concierge@greenwich.golf" [ref=e325] [cursor=pointer]:
+            - /url: mailto:concierge@greenwich.golf
+      - generic [ref=e326]:
+        - paragraph [ref=e327]: Hours
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - generic [ref=e330]: Monday — Friday
+            - generic [ref=e331]: 06:00 – 21:00
+          - generic [ref=e332]:
+            - generic [ref=e333]: Saturday
+            - generic [ref=e334]: 06:00 – 22:00
+          - generic [ref=e335]:
+            - generic [ref=e336]: Sunday
+            - generic [ref=e337]: 07:00 – 20:00
+      - generic [ref=e338]:
+        - paragraph [ref=e339]: Request a callback
+        - generic [ref=e340]:
+          - generic [ref=e341]:
+            - generic [ref=e342]: Name
+            - textbox "Name" [ref=e343]:
+              - /placeholder: Your name
+          - generic [ref=e344]:
+            - generic [ref=e345]: Phone
+            - textbox "Phone" [ref=e346]:
+              - /placeholder: +7 (___) ___-__-__
+          - button "Call me back" [ref=e347] [cursor=pointer]
+    - generic [ref=e348]:
+      - paragraph [ref=e349]: © 2026 Greenwich Private Golf Club. All rights reserved.
+      - navigation "Footer navigation" [ref=e350]:
+        - list [ref=e351]:
+          - listitem [ref=e352]:
+            - link "Membership" [ref=e353] [cursor=pointer]:
+              - /url: "#membership"
+          - listitem [ref=e354]:
+            - link "Events" [ref=e355] [cursor=pointer]:
+              - /url: "#events"
+          - listitem [ref=e356]:
+            - link "Course" [ref=e357] [cursor=pointer]:
+              - /url: "#course"
+  - button "Open Next.js Dev Tools" [ref=e363] [cursor=pointer]:
+    - img [ref=e364]

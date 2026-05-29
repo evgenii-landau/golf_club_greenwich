@@ -1,0 +1,253 @@
+- generic [ref=e4]:
+  - navigation [ref=e5]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - link "Unsplash Home" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "Unsplash Home" [ref=e9]
+        - link "Photos" [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img [ref=e12]
+        - link "Illustrations" [ref=e14] [cursor=pointer]:
+          - /url: /illustrations
+          - img [ref=e15]
+      - generic [ref=e17]:
+        - button "Explore" [ref=e18] [cursor=pointer]:
+          - img [ref=e19]
+        - button "Collections" [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+        - button "Download History" [ref=e24] [cursor=pointer]:
+          - img [ref=e25]
+      - button "Bookmarks" [ref=e28] [cursor=pointer]:
+        - img [ref=e29]
+    - generic [ref=e31]:
+      - link "Log in / Sign up" [ref=e32] [cursor=pointer]:
+        - /url: /login?referrer=%2Fs%2Fphotos%2Fgolf-course
+        - img [ref=e33]
+      - button "Language" [ref=e35] [cursor=pointer]:
+        - img [ref=e36]
+      - button "Menu" [ref=e38] [cursor=pointer]:
+        - img [ref=e39]
+  - generic [ref=e41]:
+    - generic [ref=e42]:
+      - navigation [ref=e43]:
+        - search "Find visuals sitewide" [ref=e45]:
+          - button "Search Unsplash" [ref=e46] [cursor=pointer]:
+            - img [ref=e47]
+          - combobox [ref=e49]:
+            - searchbox "Search Unsplash" [ref=e50]: golf course
+            - listbox
+          - button "Clear" [ref=e51] [cursor=pointer]:
+            - img [ref=e52]
+          - button "Visual search" [ref=e56] [cursor=pointer]:
+            - img [ref=e57]
+        - generic [ref=e59]:
+          - link "Get Unsplash+" [ref=e60] [cursor=pointer]:
+            - /url: /plus
+          - link "Log in" [ref=e61] [cursor=pointer]:
+            - /url: /login?referrer=%2Fs%2Fphotos%2Fgolf-course
+        - button "Submit an image" [ref=e63] [cursor=pointer]
+      - generic [ref=e64]:
+        - generic [ref=e70]:
+          - list [ref=e71]:
+            - listitem [ref=e72]:
+              - link "Photos 2k":
+                - /url: /s/photos/golf-course
+                - img
+                - text: Photos
+                - generic: 2k
+            - listitem [ref=e73]:
+              - link "Illustrations 230" [ref=e74] [cursor=pointer]:
+                - /url: /s/illustrations/golf-course
+                - img [ref=e75]
+                - text: Illustrations
+                - generic [ref=e77]: "230"
+            - listitem [ref=e78]:
+              - button "More" [ref=e79] [cursor=pointer]
+          - button "Filters" [ref=e81] [cursor=pointer]:
+            - img [ref=e83]
+            - text: Filters
+        - generic [ref=e85]:
+          - heading "Golf course" [level=1] [ref=e87]
+          - generic [ref=e89]:
+            - button "scroll list to the right" [ref=e91] [cursor=pointer]:
+              - img [ref=e92]
+            - generic [ref=e95]:
+              - link "golf" [ref=e97] [cursor=pointer]:
+                - /url: /s/photos/golf
+              - link "golf course aerial" [ref=e99] [cursor=pointer]:
+                - /url: /s/photos/golf-course-aerial
+              - link "golfer" [ref=e101] [cursor=pointer]:
+                - /url: /s/photos/golfer
+              - link "golf ball" [ref=e103] [cursor=pointer]:
+                - /url: /s/photos/golf-ball
+              - link "golf club" [ref=e105] [cursor=pointer]:
+                - /url: /s/photos/golf-club
+              - link "golf course sunset" [ref=e107] [cursor=pointer]:
+                - /url: /s/photos/golf-course-sunset
+              - link "green" [ref=e109] [cursor=pointer]:
+                - /url: /s/photos/green
+              - link "golf green" [ref=e111] [cursor=pointer]:
+                - /url: /s/photos/golf-green
+              - link "golf cart" [ref=e113] [cursor=pointer]:
+                - /url: /s/photos/golf-cart
+              - link "golf course grass" [ref=e115] [cursor=pointer]:
+                - /url: /s/photos/golf-course-grass
+              - link "golfing" [ref=e117] [cursor=pointer]:
+                - /url: /s/photos/golfing
+              - link "grass" [ref=e119] [cursor=pointer]:
+                - /url: /s/photos/grass
+        - generic [ref=e121]:
+          - generic [ref=e125]:
+            - generic [ref=e126]:
+              - figure [ref=e127]:
+                - generic [ref=e129]:
+                  - link "a group of golf balls sitting on top of a green field" [ref=e130]:
+                    - /url: /photos/a-group-of-golf-balls-sitting-on-top-of-a-green-field-DHugLYYeTlo
+                    - img "a group of golf balls sitting on top of a green field" [ref=e131]
+                  - link [ref=e132] [cursor=pointer]:
+                    - /url: /plus?referrer=%2Fphotos%2Fa-group-of-golf-balls-sitting-on-top-of-a-green-field-DHugLYYeTlo
+                    - img [ref=e133]
+              - figure [ref=e135]:
+                - generic [ref=e137]:
+                  - link "Asian man golfing on the course. In summer" [ref=e138]:
+                    - /url: /photos/asian-man-golfing-on-the-course-in-summer-XMrFb2WLsis
+                    - img "Asian man golfing on the course. In summer" [ref=e139]
+                  - link [ref=e140] [cursor=pointer]:
+                    - /url: /plus?referrer=%2Fphotos%2Fasian-man-golfing-on-the-course-in-summer-XMrFb2WLsis
+                    - img [ref=e141]
+              - figure [ref=e143]:
+                - generic [ref=e145]:
+                  - link "a man swinging a golf club on a golf course" [ref=e146]:
+                    - /url: /photos/a-man-swinging-a-golf-club-on-a-golf-course-mYXems_mWBc
+                    - img "a man swinging a golf club on a golf course" [ref=e147]
+                  - link [ref=e148] [cursor=pointer]:
+                    - /url: /plus?referrer=%2Fphotos%2Fa-man-swinging-a-golf-club-on-a-golf-course-mYXems_mWBc
+                    - img [ref=e149]
+              - figure [ref=e151]:
+                - link "man in black shirt and pants standing on green grass field under white clouds and blue" [ref=e154]:
+                  - /url: /photos/man-in-black-shirt-and-pants-standing-on-green-grass-field-under-white-clouds-and-blue-Yu6Z_Fia1Ls
+                  - img "man in black shirt and pants standing on green grass field under white clouds and blue" [ref=e155]
+              - figure [ref=e156]:
+                - link "closeup photo of white golf ball" [ref=e159]:
+                  - /url: /photos/closeup-photo-of-white-golf-ball-uy5ZEqUOscs
+                  - img "closeup photo of white golf ball" [ref=e160]
+              - figure [ref=e161]:
+                - generic [ref=e163]:
+                  - link "a man hitting a golf ball with a golf club" [ref=e164]:
+                    - /url: /photos/a-man-hitting-a-golf-ball-with-a-golf-club-Eqe3A0zLEgw
+                    - img "a man hitting a golf ball with a golf club" [ref=e165]
+                  - link [ref=e166] [cursor=pointer]:
+                    - /url: /plus?referrer=%2Fphotos%2Fa-man-hitting-a-golf-ball-with-a-golf-club-Eqe3A0zLEgw
+                    - img [ref=e167]
+            - generic [ref=e169]:
+              - figure [ref=e170]:
+                - link "bird's eye photo of grass field" [ref=e173]:
+                  - /url: /photos/birds-eye-photo-of-grass-field--xvKQuNtOhI
+                  - img "bird's eye photo of grass field" [ref=e174]
+              - figure [ref=e175]:
+                - link "a golf ball sitting on top of a green field" [ref=e178]:
+                  - /url: /photos/a-golf-ball-sitting-on-top-of-a-green-field-WHf1wtNMMLU
+                  - img "a golf ball sitting on top of a green field" [ref=e179]
+              - figure [ref=e180]:
+                - link "golf field under clear blue sky" [ref=e183]:
+                  - /url: /photos/golf-field-under-clear-blue-sky-Z8XlmAj65iM
+                  - img "golf field under clear blue sky" [ref=e184]
+              - figure [ref=e185]:
+                - link "photo of man swinging golf driver" [ref=e188]:
+                  - /url: /photos/photo-of-man-swinging-golf-driver-SsIIw_MET0E
+                  - img "photo of man swinging golf driver" [ref=e189]
+              - figure [ref=e190]:
+                - link "aerial view of green trees beside river during daytime" [ref=e193]:
+                  - /url: /photos/aerial-view-of-green-trees-beside-river-during-daytime-08Ipbe8GpWw
+                  - img "aerial view of green trees beside river during daytime" [ref=e194]
+              - figure [ref=e195]:
+                - generic [ref=e197]:
+                  - link "a man hitting a golf ball with a golf club" [ref=e198]:
+                    - /url: /photos/a-man-hitting-a-golf-ball-with-a-golf-club-n0fTieqhvd8
+                    - img "a man hitting a golf ball with a golf club" [ref=e199]
+                  - link [ref=e200] [cursor=pointer]:
+                    - /url: /plus?referrer=%2Fphotos%2Fa-man-hitting-a-golf-ball-with-a-golf-club-n0fTieqhvd8
+                    - img [ref=e201]
+              - figure [ref=e203]:
+                - link "person playing golf" [ref=e206]:
+                  - /url: /photos/person-playing-golf-LUPJoR3OfEg
+                  - img "person playing golf" [ref=e207]
+              - figure [ref=e208]:
+                - link "man in white t-shirt and black shorts holding golf club" [ref=e211]:
+                  - /url: /photos/man-in-white-t-shirt-and-black-shorts-holding-golf-club-kaZ6Uu54ZjE
+                  - img "man in white t-shirt and black shorts holding golf club" [ref=e212]
+            - generic [ref=e213]:
+              - link "On-brand and on budget images for your next campaign Learn More" [ref=e216] [cursor=pointer]:
+                - /url: https://e-10457.adzerk.net/r?e=eyJ2IjoiMS4xNCIsImF2Ijo4MjM1NTIsImF0Ijo1LCJidCI6MCwiY20iOjk0ODU5NTcsImNoIjo0NTE2MywiY2siOnt9LCJjciI6MzY0OTkzNjA3LCJkaSI6ImNhNGZhN2UwODEzYzQwYWViZjI4YThkZmVhM2M1MWI4IiwiZGoiOjAsImlpIjoiZWY4ZWE5OTgwOTgzNDRlYmE2ZGEyMmM5MzliOWQ1ZTMiLCJkbSI6MywiZmMiOjU0MDEzMDcxNywiZmwiOjU1ODQ4Njg0LCJpcCI6IjkxLjkyLjQzLjI0IiwibnciOjEwNDU3LCJwYyI6MCwib3AiOjAsIm1wIjowLCJlYyI6MCwiZ20iOjAsImVwIjpudWxsLCJwciI6MjA4MjgzLCJydCI6MSwicnMiOjUwMCwic2EiOiI5NiIsInNiIjoiaS0wZWEwZTk4MWRiZTFiYzYzOCIsInNwIjoxMDIxNjA3LCJzdCI6MTEyMTk1NCwidWsiOiIyYmExMDM5MC1iZjUwLTQ3NTYtOTAzOC1hNjM4YzA3ZGI1MGQiLCJ6biI6MjQxMzQ4LCJ6bSI6WzI0MTM0OF0sInRzIjoxNzc5OTk2MTI2MDA0LCJwbiI6InNlYXJjaC1pbi1mZWVkIiwiZ3IiOnRydWUsImdjIjp0cnVlLCJnQyI6dHJ1ZSwiZ2kiOnRydWUsImdzIjoicmVxIiwidHoiOiJBbWVyaWNhL05ld19Zb3JrIiwidXIiOiJodHRwczovL3Vuc3BsYXNoLmNvbS9zdHVkaW8ifQ&s=SnFis2dZXc_pXOGe31iLJVYy_s0
+                - generic [ref=e217]:
+                  - img [ref=e219]
+                  - contentinfo [ref=e220]:
+                    - generic [ref=e221]:
+                      - img [ref=e223]
+                      - generic [ref=e227]: On-brand and on budget images for your next campaign
+                    - generic [ref=e228]: Learn More
+              - figure [ref=e229]:
+                - link "green grass field near green trees under white sky during daytime" [ref=e232]:
+                  - /url: /photos/green-grass-field-near-green-trees-under-white-sky-during-daytime-fZL3EN4aJUI
+                  - img "green grass field near green trees under white sky during daytime" [ref=e233]
+              - figure [ref=e234]:
+                - link "golf ball on green grass field during daytime" [ref=e237]:
+                  - /url: /photos/golf-ball-on-green-grass-field-during-daytime-awin-9RBlpE
+                  - img "golf ball on green grass field during daytime" [ref=e238]
+              - figure [ref=e239]:
+                - link "2 person walking on green grass field during daytime" [ref=e242]:
+                  - /url: /photos/2-person-walking-on-green-grass-field-during-daytime-Nmh-pEBRt2Y
+                  - img "2 person walking on green grass field during daytime" [ref=e243]
+              - figure [ref=e244]:
+                - link "green pine trees on green grass field near mountain under white clouds during daytime" [ref=e247]:
+                  - /url: /photos/green-pine-trees-on-green-grass-field-near-mountain-under-white-clouds-during-daytime-gJeusCuFyYA
+                  - img "green pine trees on green grass field near mountain under white clouds during daytime" [ref=e248]
+              - figure [ref=e249]:
+                - link "man in black shirt and white shorts playing golf during daytime" [ref=e252]:
+                  - /url: /photos/man-in-black-shirt-and-white-shorts-playing-golf-during-daytime-m0iXio5FF7M
+                  - img "man in black shirt and white shorts playing golf during daytime" [ref=e253]
+              - figure [ref=e254]:
+                - link "a view of a golf course from the green" [ref=e257]:
+                  - /url: /photos/a-view-of-a-golf-course-from-the-green-RI5g7U0kwpM
+                  - img "a view of a golf course from the green" [ref=e258]
+          - generic [ref=e261]:
+            - heading "Browse premium images on iStock | Claim your discount now" [level=2] [ref=e262]:
+              - text: Browse premium images on iStock
+              - generic [ref=e263]: "| Claim your discount now"
+            - generic [ref=e265]:
+              - link "Calm waters and sand traps add challenge and beauty to the fairway." [ref=e266] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/calm-waters-and-sand-traps-add-challenge-and-beauty-to-the-fairway-gm2253070554-666476569?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3A4ef0378c-d1ee-486e-9711-b385f50c32a2
+                - img "Calm waters and sand traps add challenge and beauty to the fairway." [ref=e267]
+              - link "Golf clubs and balls on a green lawn in a beautiful golf course with morning sunshine." [ref=e268] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/golf-clubs-and-balls-on-a-green-lawn-in-a-beautiful-golf-course-with-morning-sunshine-gm2223639805-639828823?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3A524ac3d8-cfcb-475c-a781-d570dfcfbbc0
+                - img "Golf clubs and balls on a green lawn in a beautiful golf course with morning sunshine." [ref=e269]
+              - link "Golf club strike the ball on the green in a sunny course with trees in the background" [ref=e270] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/golf-club-strike-the-ball-on-the-green-in-a-sunny-course-with-trees-in-the-background-gm2273094507-685476510?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3A610e7369-cd37-4c4b-a040-f34275c94507
+                - img "Golf club strike the ball on the green in a sunny course with trees in the background" [ref=e271]
+              - link "18th hole on golf course" [ref=e272] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/18th-hole-on-golf-course-gm1792492923-547841673?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3A096c829c-4078-4b6c-bc0e-2c9204c6e24f
+                - img "18th hole on golf course" [ref=e273]
+              - link "Golf course panorama at dramatic sunrise with green fairways and forest" [ref=e274] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/golf-course-panorama-at-dramatic-sunrise-with-green-fairways-and-forest-gm2245957759-659941974?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3Ad6054353-f6c5-4391-a6fe-c4d4fb609ede
+                - img "Golf course panorama at dramatic sunrise with green fairways and forest" [ref=e275]
+              - link "Vertical close-up of a golf ball on green grass under bright sun. Selective focus with blurred bokeh background. High-quality authentic imagery for mobile marketing, social media, and luxury sports lifestyle. Perfect for vertical ads and stories." [ref=e276] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/vertical-close-up-of-a-golf-ball-on-green-grass-under-bright-sun-selective-focus-gm2257057366-670172227?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3Ac3e1567c-0a80-4fea-ae85-e6f2088321bc
+                - img "Vertical close-up of a golf ball on green grass under bright sun. Selective focus with blurred bokeh background. High-quality authentic imagery for mobile marketing, social media, and luxury sports lifestyle. Perfect for vertical ads and stories." [ref=e277]
+              - link "Lush green fairway looking towards the green on a sunny day" [ref=e278] [cursor=pointer]:
+                - /url: https://www.istockphoto.com/photo/lush-green-fairway-looking-towards-the-green-on-a-sunny-day-gm170619994-2227800?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3A140c8fb7-a278-47d9-af29-ec02e89d7d23
+                - img "Lush green fairway looking towards the green on a sunny day" [ref=e279]
+              - generic [ref=e280]:
+                - link "Lush Green Park Landscape with Trees and Water" [ref=e281] [cursor=pointer]:
+                  - /url: https://www.istockphoto.com/photo/lush-green-park-landscape-with-trees-and-water-gm2264803174-677513909?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3Aa3295791-e2bf-487c-9198-ef7b46e76320
+                  - img "Lush Green Park Landscape with Trees and Water" [ref=e282]
+                - link "View more on iStock ↗" [ref=e283] [cursor=pointer]:
+                  - /url: https://www.istockphoto.com/search/2/image?utm_source=unsplash&utm_medium=affiliate&utm_campaign=srp_photos_bottom&utm_content=https%3A%2F%2Funsplash.com%2Fs%2Fphotos%2Fgolf-course&utm_term=golf+course%3A%3A%3A%3A42b17674-40b1-4a71-bf1a-62ddf744f6d6&phrase=golf+course&alloweduse=availableforalluses&excludenudity=true&sort=best&mediatype=photography
+          - button "Load more" [ref=e287] [cursor=pointer]
+          - generic [ref=e288]:
+            - link [ref=e289] [cursor=pointer]:
+              - /url: /
+              - img [ref=e290]
+            - paragraph [ref=e292]: Make something awesome
+    - generic:
+      - region "Notifications"

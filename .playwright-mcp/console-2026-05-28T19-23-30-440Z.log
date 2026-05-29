@@ -1,0 +1,7 @@
+[     175ms] [LOG] %cmetric: color:gray {name: INP, entries: Array(1), value: 16, rating: good, delta: 16} @ https://unsplash.com/a/en-US/4160.49989f47.js:13
+[     175ms] [LOG] %cusr: color:gray {locale: en-US} @ https://unsplash.com/a/en-US/4160.49989f47.js:13
+[     175ms] [LOG] %croute_data: color:gray Search-Photos @ https://unsplash.com/a/en-US/4160.49989f47.js:13
+[     176ms] [LOG] %cmetric: color:gray {name: CLS, entries: Array(0), value: 0, rating: good, delta: 0} @ https://unsplash.com/a/en-US/4160.49989f47.js:13
+[     176ms] [LOG] %cusr: color:gray {locale: en-US} @ https://unsplash.com/a/en-US/4160.49989f47.js:13
+[     176ms] [LOG] %croute_data: color:gray Search-Photos @ https://unsplash.com/a/en-US/4160.49989f47.js:13
+[     391ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://images.unsplash.com/favicon.ico:0
